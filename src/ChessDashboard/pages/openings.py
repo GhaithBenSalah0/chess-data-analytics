@@ -17,7 +17,7 @@ def openings() :
         "Generally, the goal for both players in the opening is to develop the pieces, control the center, and get the king safe.")
     with col2.container(border=True) :
         st.metric("the most popular opening among all the games",data_process.top_opening(chess))
-        st.image("IMAGE_PATH",caption="Sicilian Defense",width='content')
+        st.image(IMAGE_PATH,caption="Sicilian Defense",width='content')
     with col3.container(border=True) :
         st.subheader("Top 10 Openins In the 20k games")
         st.write(data_process.top_openings(chess))
