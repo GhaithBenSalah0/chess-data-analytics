@@ -1,7 +1,8 @@
-
+[project]
+name = "pandaslearn"
 [tool.uv]
 package = false
-version = "0.1.0"
+required-version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
