@@ -1,8 +1,11 @@
 import pandas as pd
 import streamlit as st
 import plotly.express as px
+from pathlib import Path
 from utils import data_loader,data_process,data_visualization
 
+PROJECT_DIR = Path(__file__).resolve().parents[1]
+IMAGE_PATH = PROJECT_DIR / "images" / "The Sicilian Defense Explained.jpeg"
 def openings() :
     chess = data_loader.load_data()
     col1,col2,col3 = st.columns(3)
@@ -14,7 +17,7 @@ def openings() :
         "Generally, the goal for both players in the opening is to develop the pieces, control the center, and get the king safe.")
     with col2.container(border=True) :
         st.metric("the most popular opening among all the games",data_process.top_opening(chess))
-        st.image("../images/The Sicilian Defense Explained.jpeg",caption="Sicilian Defense",width='content')
+        st.image("IMAGE_PATH",caption="Sicilian Defense",width='content')
     with col3.container(border=True) :
         st.subheader("Top 10 Openins In the 20k games")
         st.write(data_process.top_openings(chess))
