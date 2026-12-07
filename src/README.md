@@ -96,14 +96,14 @@ streamlit run src/ChessDashboard/app.py
 ![Overview](screenshots/overview.png)
 
 ### Rating Analysis
-![Rating Analysis](screenshots/rating_analysis.png)
-
+![Rating Analysis](screenshots/rating_analysis(1).png)
+![Rating Analysis](screenshots/rating_analysis(2).png)
 ### Opening Analysis
-![Opening Analysis](screenshots/openings.png)
-
+![Opening Analysis](screenshots/openings(1).png)
+![Opening Analysis](screenshots/openings(2).png)
 ### Game Explorer
-![Game Explorer](screenshots/game_explorer.png)
-
+![Game Explorer](screenshots/game_explorer(1).png)
+![Game Explorer](screenshots/game_explorer(2).png)
 ## Key Findings
 
 - **Winning Percentage by Player Color:** Comparison of White and Black winning percentages to explore whether playing with White provides a noticeable advantage.
