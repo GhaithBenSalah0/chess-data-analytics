@@ -1,6 +1,7 @@
 # Chess Data Analytics Dashboard
 
 An interactive data analytics project exploring chess games, player ratings, winning patterns and opening strategies using Python and Streamlit.
+Link : https://chesslytics.streamlit.app/
 
 ## Project Overview
 
